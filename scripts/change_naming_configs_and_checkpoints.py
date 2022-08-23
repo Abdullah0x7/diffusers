@@ -21,6 +21,8 @@ import torch
 from diffusers import UNet2DModel, UNet2DConditionModel
 from transformers.file_utils import has_file
 
+import utils.transport
+import utils.session
 do_only_config = False
 do_only_weights = True
 do_only_renaming = False
